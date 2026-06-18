@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Pixel Buddy: Smart Summary Assistant",
+  "short_name": "Pixel Buddy",
+  "version": "1.6.0",
+  "description": "A stable pixel assistant with improved local webpage summarization, working settings, saved notes, slow walking, fire animation, focus timer, and break reminders.",
+  "icons": {
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Pixel Buddy",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "32": "assets/icon32.png",
+      "48": "assets/icon48.png",
+      "128": "assets/icon128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/buddy-idle.png",
+        "assets/buddy-walk-1.png",
+        "assets/buddy-walk-2.png",
+        "assets/buddy-power.png"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

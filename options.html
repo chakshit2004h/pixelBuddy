@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Pixel Buddy Settings</title><link rel="stylesheet" href="options.css"></head>
+<body>
+<main class="wrap">
+  <section class="hero"><img src="assets/buddy-power.png" alt="Pixel Buddy"><div><h1>Pixel Buddy Final</h1><p>Slow walking pixel assistant with fire-on-resume animation.</p></div></section>
+
+  <section class="card">
+    <h2>Assistant</h2>
+    <div class="toggles">
+      <label><input type="checkbox" id="enabled"> Enable mascot</label>
+      <label><input type="checkbox" id="walking"> Walk along bottom</label>
+      <label><input type="checkbox" id="fireOnResume"> Fire animation when walking resumes</label>
+      <label><input type="checkbox" id="breakReminders"> Break reminders</label>
+      <label><input type="checkbox" id="distractionWarning"> Distraction warning</label>
+      <label><input type="checkbox" id="autoHideBubble"> Auto-hide function panel</label>
+      <label><input type="checkbox" id="specialAnimations"> Random dash animations</label>
+    </div>
+    <div class="grid">
+      <label>Size
+        <select id="size"><option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option></select>
+      </label>
+      <label>Personality
+        <select id="personality"><option value="friendly">Friendly</option><option value="funny">Funny</option><option value="strict">Strict</option></select>
+      </label>
+      <label>Walking speed
+        <input type="number" id="speed" min="0.2" max="3" step="0.05">
+      </label>
+      <label>Break interval minutes
+        <input type="number" id="breakMinutes" min="1" max="240">
+      </label>
+      <label>Random dash every seconds
+        <input type="number" id="specialFrequency" min="10" max="180">
+      </label>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Distracting domains</h2>
+    <p class="hint">One domain per line. Pixel Buddy shows a soft warning, not a hard block.</p>
+    <textarea id="distractingDomains" rows="7" placeholder="youtube.com&#10;instagram.com"></textarea>
+  </section>
+
+  <section class="card actions">
+    <button id="save">Save Settings</button>
+    <button id="reset" class="secondary">Reset Defaults</button>
+    <button id="exportNotes" class="secondary">Export Notes</button>
+    <button id="clearNotes" class="danger">Clear Notes</button>
+  </section>
+
+  <section class="card"><h2>Saved page notes</h2><div id="notes"></div></section>
+</main>
+<script src="options.js"></script>
+</body>
+</html>

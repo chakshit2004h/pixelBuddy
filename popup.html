@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Pixel Buddy</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <main>
+    <section id="lockedView">
+      <header><img src="assets/icon48.png" alt=""><div><h1>Pixel Buddy</h1><p>Unlock the complete extension</p></div></header>
+      <div class="price">₹949 one-time payment</div>
+      <div class="access">Lifetime access</div>
+      <button id="buyButton">Buy Pixel Buddy</button>
+      <div class="purchase-label">Already purchased?</div>
+      <input id="licenseKey" type="text" autocomplete="off" placeholder="Enter license key">
+      <button id="activateLicense">Activate License</button>
+      <p id="licenseMessage" class="message" role="status"></p>
+    </section>
+
+    <section id="activeView" hidden>
+      <header><img src="assets/icon48.png" alt=""><div><h1>Pixel Buddy</h1><p>Final focus assistant</p></div></header>
+      <label class="switch-row"><span>Enable Buddy</span><input type="checkbox" id="enabled"></label>
+      <label class="switch-row"><span>Walking</span><input type="checkbox" id="walking"></label>
+      <label class="switch-row"><span>Fire on resume</span><input type="checkbox" id="fireOnResume"></label>
+      <label class="switch-row"><span>Break reminders</span><input type="checkbox" id="breakReminders"></label>
+      <button id="options">Open Settings</button>
+    </section>
+  </main>
+<script src="popup.js"></script>
+</body>
+</html>
